@@ -1,4 +1,6 @@
-﻿namespace G_NET_27_OOP_3
+﻿using G_NET_27_OOP_3.Class;
+
+namespace G_NET_27_OOP_3
 {
     internal class Program
     {
@@ -21,6 +23,35 @@
             //c) make class cant be inhertied and make method cant be override on it
             // d) yes can be use object from seaked class but cant be inherit from it 
             #endregion
+            #endregion
+
+
+            #region Practical (Extending the Movie Ticket Booking System)
+            Cinema cinema = new Cinema("Cineplex");
+            cinema.OpenCinema();
+            Ticket ticket01 = new StandardTicket("Inception", 120.0m, "A-5");
+          
+            Ticket ticket02 = new VIPTicket("Avengers", 200.0m, true);
+       
+            Ticket ticket03 = new IMAXTicket("Avatar", 180.0m, true);
+          
+            cinema.AddTicket(ticket01);
+            cinema.AddTicket(ticket02);
+            cinema.AddTicket(ticket03);
+
+            cinema.PrintAllTickets();
+            Console.WriteLine("All Ticket");
+
+            Console.WriteLine(Ticket.GetTotalTickets());
+
+
+
+
+
+
+
+            cinema.CloseCinema();
+
             #endregion
         }
     }
